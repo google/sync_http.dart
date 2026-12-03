@@ -9,13 +9,13 @@ import 'dart:typed_data' show BytesBuilder;
 
 import 'line_decoder.dart';
 
-// ignore: avoid_classes_with_only_static_members
 /// A simple synchronous HTTP client.
 ///
 /// This is a two-step process. When a [SyncHttpClientRequest] is returned the
 /// underlying network connection has been established, but no data has yet been
 /// sent. The HTTP headers and body can be set on the request, and close is
 /// called to send it to the server and get the [SyncHttpClientResponse].
+// ignore: avoid_classes_with_only_static_members
 abstract class SyncHttpClient {
   /// Send a GET request to the provided URL.
   static SyncHttpClientRequest getUrl(Uri uri) =>
