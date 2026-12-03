@@ -1,5 +1,5 @@
 name: sync_http
-version: 0.3.2-wip
+version: 0.3.2
 description: Synchronous HTTP client for Dart.
 repository: https://github.com/google/sync_http.dart
 
