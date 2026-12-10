@@ -1,6 +1,8 @@
-## 0.3.2-wip
+## 0.3.2
 
 * Require Dart 3.7
+* Use separate libraries instead of `part` files, which also stops using a
+  library name in `part of`.
 
 ## 0.3.1
 
